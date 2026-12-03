@@ -1,0 +1,36 @@
+{
+  "upload_type": "dataset",
+  "title": "School Year Dates 2026–27 of 1,345 U.S. Public School Districts (SchoolDates)",
+  "creators": [
+    {
+      "name": "BiLingoPlus LLC"
+    }
+  ],
+  "description": "<p>Key dates of the 2026–27 school year for 1,345 U.S. public school districts in 48 states and the District of Columbia, one row per district: first and last day for students and the first and last day of Thanksgiving, winter and spring break. Each row gives the day we read the district&#x27;s calendar and the calendar we read.</p><p>Live version and documentation: <a href=\"https://schooldates.org/data/\">schooldates.org/data/</a>. Methodology: <a href=\"https://schooldates.org/methodology/\">schooldates.org/methodology/</a>.</p>",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "school calendar",
+    "school districts",
+    "K-12",
+    "education",
+    "United States",
+    "winter break",
+    "spring break",
+    "Thanksgiving",
+    "open data"
+  ],
+  "language": "eng",
+  "version": "2026-27.3",
+  "related_identifiers": [
+    {
+      "identifier": "https://schooldates.org/data/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://schooldates.org/methodology/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}

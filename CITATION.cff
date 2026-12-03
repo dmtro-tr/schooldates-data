@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+type: dataset
+title: "School Year Dates 2026–27 of 1,345 U.S. Public School Districts (SchoolDates)"
+message: "If you use this dataset, please cite it as below."
+authors:
+  - name: "BiLingoPlus LLC"
+    website: "https://schooldates.org/about/"
+    email: "info@bilingoplus.com"
+version: "2026-27.3"
+date-released: "2026-12-03"
+license: CC-BY-4.0
+url: "https://schooldates.org/data/"
+repository: "https://github.com/dmtro-tr/schooldates-data"
+keywords:
+  - school calendar
+  - school districts
+  - K-12
+  - United States
+  - winter break
+  - spring break

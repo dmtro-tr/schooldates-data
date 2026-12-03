@@ -1,0 +1,148 @@
+{
+  "profile": "tabular-data-package",
+  "name": "schooldates-us-school-district-calendars-2026-27",
+  "title": "School Year Dates 2026–27 of 1,345 U.S. Public School Districts (SchoolDates)",
+  "description": "Key dates of the 2026–27 school year for 1,345 U.S. public school districts in 48 states and the District of Columbia, one row per district: first and last day for students and the first and last day of Thanksgiving, winter and spring break. Each row gives the day we read the district's calendar and the calendar we read.",
+  "homepage": "https://schooldates.org/data/",
+  "version": "2026-27.3",
+  "created": "2026-11-30T00:00:00Z",
+  "keywords": [
+    "school calendar",
+    "school districts",
+    "K-12",
+    "United States",
+    "winter break",
+    "spring break",
+    "Thanksgiving"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "BiLingoPlus LLC (SchoolDates)",
+      "path": "https://schooldates.org/about/",
+      "email": "info@bilingoplus.com",
+      "role": "publisher"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Published calendars of each school district (see source_url)",
+      "path": "https://schooldates.org/methodology/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "schooldates-2026-27-districts",
+      "path": "data/schooldates-2026-27-districts.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 320204,
+      "dialect": {
+        "delimiter": ",",
+        "lineTerminator": "\r\n",
+        "header": true
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "state",
+            "type": "string",
+            "description": "U.S. state name, or \"District of Columbia\".",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "district",
+            "type": "string",
+            "description": "The district's full name as the district publishes it.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "first_day",
+            "type": "date",
+            "description": "First day of school for students. Where the calendar gives it only for some grades, the date it gives; empty if the calendar has no first day."
+          },
+          {
+            "name": "last_day",
+            "type": "date",
+            "description": "Last day of school for students; empty if not given."
+          },
+          {
+            "name": "thanksgiving_break_start",
+            "type": "date",
+            "description": "First day of the Thanksgiving break as the district's calendar gives it."
+          },
+          {
+            "name": "thanksgiving_break_end",
+            "type": "date",
+            "description": "Last day of the Thanksgiving break; equals the start for a one-day break."
+          },
+          {
+            "name": "winter_break_start",
+            "type": "date",
+            "description": "First day of winter break as the calendar gives it (weekends included where the district lists them)."
+          },
+          {
+            "name": "winter_break_end",
+            "type": "date",
+            "description": "Last day of winter break."
+          },
+          {
+            "name": "spring_break_start",
+            "type": "date",
+            "description": "First day of the break the district calls spring break; the longest one if it names more than one."
+          },
+          {
+            "name": "spring_break_end",
+            "type": "date",
+            "description": "Last day of that spring break."
+          },
+          {
+            "name": "district_page_url",
+            "type": "string",
+            "description": "The district's page on SchoolDates with every date of the year we read and the district's own wording.",
+            "format": "uri",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "description": "The calendar we read: the district's calendar page where we know it, the state's published summary of district calendars where we read it from there, otherwise the district's website.",
+            "format": "uri",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "read_date",
+            "type": "date",
+            "description": "The day we last read that calendar (YYYY-MM-DD). A date already past by then, such as the first day, is kept from an earlier reading.",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "missingValues": [
+          ""
+        ],
+        "primaryKey": [
+          "state",
+          "district"
+        ]
+      }
+    }
+  ]
+}
