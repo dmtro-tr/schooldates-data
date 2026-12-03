@@ -1,5 +1,7 @@
 # SchoolDates: school year dates 2026–27 of 1,345 U.S. public school districts
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24798516.svg)](https://doi.org/10.5281/zenodo.24798516)
+
 Key dates of the 2026–27 school year for 1,345 U.S. public school districts in 48 states and the District of Columbia, one row per district: first and last day for students and the first and last day of Thanksgiving, winter and spring break. Each row gives the day we read the district's calendar and the calendar we read.
 
 - **File:** [`data/schooldates-2026-27-districts.csv`](data/schooldates-2026-27-districts.csv) — UTF-8, comma-separated, CRLF line ends, one header row, ISO 8601 dates. Version 2026-27.3 (file changed 2026-12-03).
@@ -30,10 +32,15 @@ Filled cells: first day 1237, last day 1139, Thanksgiving break 1196, winter bre
 
 The file covers the districts whose own calendars we could read, not every district in the country (there are about 13,000). It is not a random sample, so treat counts by state as coverage, not as a representative share. An empty cell means the calendar we read gives no such date; we never estimate one. Districts revise calendars during the year: the district's own calendar, linked in `source_url`, is the one that counts.
 
+## Copies
+
+- Zenodo (DOI for all versions): https://doi.org/10.5281/zenodo.24798516
+- Kaggle: https://www.kaggle.com/datasets/bilingoplus/us-school-district-calendars-2026-27
+
 ## License and citation
 
 The compilation is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use it for anything, including commercially, with credit to SchoolDates. The dates themselves are facts published by the districts. Please cite:
 
-> SchoolDates (BiLingoPlus LLC). *School Year Dates 2026–27 of 1,345 U.S. Public School Districts*, version 2026-27.3. https://schooldates.org/data/
+> SchoolDates (BiLingoPlus LLC). *School Year Dates 2026–27 of 1,345 U.S. Public School Districts*, version 2026-27.3. https://schooldates.org/data/ · https://doi.org/10.5281/zenodo.24798516
 
 Found a wrong date? Open an issue with the district's calendar link, or write to info@bilingoplus.com.

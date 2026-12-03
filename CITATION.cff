@@ -9,6 +9,7 @@ authors:
 version: "2026-27.3"
 date-released: "2026-12-03"
 license: CC-BY-4.0
+doi: "10.5281/zenodo.24798516"
 url: "https://schooldates.org/data/"
 repository: "https://github.com/dmtro-tr/schooldates-data"
 keywords:
