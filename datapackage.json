@@ -4,7 +4,7 @@
   "title": "School Year Dates 2026–27 of 1,345 U.S. Public School Districts (SchoolDates)",
   "description": "Key dates of the 2026–27 school year for 1,345 U.S. public school districts in 48 states and the District of Columbia, one row per district: first and last day for students and the first and last day of Thanksgiving, winter and spring break. Each row gives the day we read the district's calendar and the calendar we read.",
   "homepage": "https://schooldates.org/data/",
-  "version": "2026-27.3",
+  "version": "2026-27.4",
   "created": "2026-11-30T00:00:00Z",
   "keywords": [
     "school calendar",
@@ -44,7 +44,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 320204,
+      "bytes": 329724,
       "dialect": {
         "delimiter": ",",
         "lineTerminator": "\r\n",
@@ -133,6 +133,11 @@
             "constraints": {
               "required": true
             }
+          },
+          {
+            "name": "unnamed_breaks",
+            "type": "string",
+            "description": "Breaks in this row that are days the district closes school in that break's usual window without calling them a break (for example \"Student & Staff Holiday\"), separated by \";\" (thanksgiving, winter, spring); empty when every break in the row is named by the district."
           }
         ],
         "missingValues": [

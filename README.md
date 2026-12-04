@@ -4,7 +4,7 @@
 
 Key dates of the 2026–27 school year for 1,345 U.S. public school districts in 48 states and the District of Columbia, one row per district: first and last day for students and the first and last day of Thanksgiving, winter and spring break. Each row gives the day we read the district's calendar and the calendar we read.
 
-- **File:** [`data/schooldates-2026-27-districts.csv`](data/schooldates-2026-27-districts.csv) — UTF-8, comma-separated, CRLF line ends, one header row, ISO 8601 dates. Version 2026-27.3 (file changed 2026-12-03).
+- **File:** [`data/schooldates-2026-27-districts.csv`](data/schooldates-2026-27-districts.csv) — UTF-8, comma-separated, CRLF line ends, one header row, ISO 8601 dates. Version 2026-27.4 (file changed 2026-12-04).
 - **Live version and documentation:** https://schooldates.org/data/ — the file there is rebuilt when districts change their calendars; this repository holds tagged snapshots.
 - **Methodology:** https://schooldates.org/methodology/ · **Corrections:** https://schooldates.org/corrections/
 
@@ -25,8 +25,9 @@ Key dates of the 2026–27 school year for 1,345 U.S. public school districts in
 | `district_page_url` | url | The district's page on SchoolDates with every date of the year we read and the district's own wording. |
 | `source_url` | url | The calendar we read: the district's calendar page where we know it, the state's published summary of district calendars where we read it from there, otherwise the district's website. |
 | `read_date` | date | The day we last read that calendar (YYYY-MM-DD). A date already past by then, such as the first day, is kept from an earlier reading. |
+| `unnamed_breaks` | string | Breaks in this row that are days the district closes school in that break's usual window without calling them a break (for example "Student & Staff Holiday"), separated by ";" (thanksgiving, winter, spring); empty when every break in the row is named by the district. |
 
-Filled cells: first day 1237, last day 1139, Thanksgiving break 1196, winter break 1218, spring break 1190 of 1,345 rows. Calendars read 2026-11-06 to 2026-11-13.
+Filled cells: first day 1239, last day 1139, Thanksgiving break 1311, winter break 1304, spring break 1266 of 1,345 rows (of these, 112, 86 and 76 are unnamed closures, see `unnamed_breaks`). Calendars read 2026-11-06 to 2026-11-13.
 
 ## Coverage and caveats
 
@@ -41,6 +42,6 @@ The file covers the districts whose own calendars we could read, not every distr
 
 The compilation is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use it for anything, including commercially, with credit to SchoolDates. The dates themselves are facts published by the districts. Please cite:
 
-> SchoolDates (BiLingoPlus LLC). *School Year Dates 2026–27 of 1,345 U.S. Public School Districts*, version 2026-27.3. https://schooldates.org/data/ · https://doi.org/10.5281/zenodo.24798516
+> SchoolDates (BiLingoPlus LLC). *School Year Dates 2026–27 of 1,345 U.S. Public School Districts*, version 2026-27.4. https://schooldates.org/data/ · https://doi.org/10.5281/zenodo.24798516
 
 Found a wrong date? Open an issue with the district's calendar link, or write to info@bilingoplus.com.
